@@ -95,7 +95,7 @@ public class EasyAutomationRecipes implements Runnable {
             ItemList.Sensor_IV,
             ItemList.Hatch_CraftingInput_Bus_Slave,
             TierEU.RECIPE_LuV);
-        addUpgrade(ItemList.Hatch_Input_Bus_ME, ItemList.Super_Tank_IV, ItemList.Hatch_Input_ME, TierEU.RECIPE_LuV);
+        addUpgrade(ItemList.Hatch_Input_Bus_ME, ItemList.Super_Tank_IV, ItemList.Hatch_Input_ME, TierEU.RECIPE_EV);
         addUpgrade(
             ItemList.Hatch_Input_Bus_ME_Advanced,
             ItemList.Super_Tank_IV,
